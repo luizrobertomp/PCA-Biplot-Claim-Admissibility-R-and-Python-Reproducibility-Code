@@ -1,0 +1,13 @@
+scenario,basis,target_matrix,plane,var1,var2,angle_deg,cos,angle_label
+C,coordinate_aligned,Sigma_C,PC1-PC2,X_1,X_2,90.0,0.0,90.0
+C,coordinate_aligned,Sigma_C,PC1-PC2,X_1,X_3,,,ud
+C,coordinate_aligned,Sigma_C,PC1-PC2,X_1,X_4,,,ud
+C,coordinate_aligned,Sigma_C,PC1-PC2,X_2,X_3,,,ud
+C,coordinate_aligned,Sigma_C,PC1-PC2,X_2,X_4,,,ud
+C,coordinate_aligned,Sigma_C,PC1-PC2,X_3,X_4,,,ud
+C,rotated_admissible,Sigma_C,PC1-PC2,X_1,X_2,103.2234782776731,-0.22874979751712907,103.2
+C,rotated_admissible,Sigma_C,PC1-PC2,X_1,X_3,72.9519129827808,0.2931742060316345,73.0
+C,rotated_admissible,Sigma_C,PC1-PC2,X_1,X_4,91.9616425346318,-0.034230432687836806,92.0
+C,rotated_admissible,Sigma_C,PC1-PC2,X_2,X_3,176.17539126045392,-0.9977729113849123,176.2
+C,rotated_admissible,Sigma_C,PC1-PC2,X_2,X_4,164.8148791876951,-0.9650845500530831,164.8
+C,rotated_admissible,Sigma_C,PC1-PC2,X_3,X_4,19.009729551850985,0.9454632763548493,19.0

@@ -1,0 +1,9 @@
+scenario,basis,target_matrix,plane,variable,x_coordinate,y_coordinate
+C,coordinate_aligned,Sigma_C,PC1-PC2,X_1,7.952707287670506,0.0
+C,coordinate_aligned,Sigma_C,PC1-PC2,X_2,0.0,7.952707287670506
+C,coordinate_aligned,Sigma_C,PC1-PC2,X_3,0.0,0.0
+C,coordinate_aligned,Sigma_C,PC1-PC2,X_4,0.0,0.0
+C,rotated_admissible,Sigma_C,PC1-PC2,X_1,-3.8410317285884905,6.918968189189752
+C,rotated_admissible,Sigma_C,PC1-PC2,X_2,-1.152626744117545,-1.0473437153106988
+C,rotated_admissible,Sigma_C,PC1-PC2,X_3,1.545616455011905,1.6052760745425514
+C,rotated_admissible,Sigma_C,PC1-PC2,X_4,6.69137880493729,3.4204667209177892

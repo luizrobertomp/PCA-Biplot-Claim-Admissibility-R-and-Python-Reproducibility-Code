@@ -1,0 +1,18 @@
+PUBLIC CODE ARCHIVE - ACTION REQUIRED
+
+Recommended route: GitHub + Zenodo
+1. Create a public GitHub repository, for example PCA-biplot-claim-admissibility.
+2. Upload the contents of Code_Repository_V109.zip.
+3. Create a tagged release, such as v1.0.0.
+4. Sign in to Zenodo and enable the repository under GitHub integration.
+5. Archive the release in Zenodo. Zenodo will mint a version DOI and a concept DOI.
+6. Cite the version DOI for the exact submitted release.
+7. Insert the repository URL and DOI in Data and Code Availability and add a reference-list entry.
+
+Alternative: direct Zenodo deposit
+1. Create a new Zenodo upload and upload Code_Repository_V109.zip.
+2. Enter the title, authors, ORCIDs, description, keywords, licence, and related manuscript title.
+3. Reserve a DOI before publication if the manuscript must cite it immediately.
+4. Publish the record and insert its DOI and URL in the manuscript.
+
+Suggested licences, subject to author approval: MIT for code and CC BY 4.0 for documentation and numerical outputs.

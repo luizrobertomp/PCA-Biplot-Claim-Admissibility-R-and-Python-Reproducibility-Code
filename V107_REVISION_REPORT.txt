@@ -1,0 +1,22 @@
+Major revision for JRSS-B positioning
+
+Implemented:
+1. Formal definition of a PCA-biplot claim.
+2. Formal claim-admissibility criterion with target alignment, spectral identifiability, and projection adequacy.
+3. Proposition decomposing representational failure into three distinct modes.
+4. Operational six-step diagnostic procedure with explicit inputs and outputs.
+5. Technical assumptions: positive marginal variances and positive-semidefinite target matrices.
+6. Proposition 1 narrowed to claims proved directly; exceptional shared invariant subspaces moved to a remark.
+7. Angular language refined: covariance is reconstructed by full-space inner products, whereas angles are marginal-variance-normalised.
+8. Scenarios renumbered consecutively A-F.
+9. Main Figure 3 corrected to display PC1-PC2 and PC2-PC3.
+10. Alt text added for all main figures; individual vector PDF figures supplied.
+11. Abstract checked at 200 words; six keywords retained in alphabetical order.
+12. UK spelling harmonised in the main text.
+13. Development headers, timestamps, and obsolete version references removed.
+14. Main bibliography restricted to cited references; R citation corrected to 2024 for R 4.3.3.
+15. Data and Code Availability revised to distinguish reviewer-accessible submission code from the future public DOI record.
+16. R and Python code packages retained and extended with a generic claim-admissibility helper.
+
+Not added:
+- No real-data application or finite-sample inferential study was added. The revised manuscript makes the population diagnostic algorithm explicit and identifies sample reliability as a separate inferential layer.

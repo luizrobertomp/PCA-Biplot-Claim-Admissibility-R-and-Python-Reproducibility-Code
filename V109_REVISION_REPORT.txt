@@ -1,0 +1,21 @@
+V109 REVISION AND EDITORIAL DECISION RECORD
+
+Implemented
+- Abstract rewritten around scientific-claim admissibility and the admissible/non-admissible decision.
+- Cover letter shortened and focused on novelty, practical relevance, verification, and journal fit.
+- Introduction condensed while preserving the formal contribution.
+- Recent-reference audit completed for the main manuscript and principal recent references in SM5.
+- Data and Code Availability revised to distinguish the reviewer package from the future public DOI archive.
+
+Recent-reference audit
+- Brereton (2025), DOI 10.1002/cem.3607: publisher metadata confirmed.
+- Graffelman (2025), DOI 10.1080/10618600.2025.2469757: publisher metadata confirmed.
+- Settanni and Srai (2026), DOI 10.1007/s11135-025-02266-9: publication metadata confirmed; online publication in 2025 and volume publication in 2026 are consistent.
+- Szwagier and Pennec: the unverified 2026 Statistical Science/in-press record and DOI were replaced by the verifiable arXiv record arXiv:2307.15348 (2023).
+- R Core Team: year aligned with the R 4.3.3 workflow.
+
+Recommendations not incorporated, with justification
+1. Real-data application: not added. A real dataset can illustrate workflow but cannot objectively validate target alignment, population multiplicity, or full-dimensional representational truth because these population quantities are unobserved. The controlled population scenarios remain the validation design.
+2. Full finite-sample inferential layer: not added. The manuscript defines the population object and diagnostic that bootstrap or perturbation procedures would estimate and calibrate. A partial inferential treatment would broaden the paper without resolving the complete near-multiplicity and sampling problem.
+3. Public repository DOI: not yet inserted because it can only be minted after external deposit. A repository-ready package and instructions are supplied.
+4. Further major reduction of SM5: not adopted. SM5 remains the technical foundation, while the main contains the definitions, proposition, and operational criterion required to establish novelty.
